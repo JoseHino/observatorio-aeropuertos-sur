@@ -4,7 +4,7 @@ Pasajeros, operaciones, carga, mercados y rutas de los aeropuertos de Andalucía
 (Málaga, Sevilla, Granada-Jaén, Almería, Jerez, Córdoba) y de Gibraltar, con
 Madrid-Barajas y Barcelona-El Prat como referencia.
 
-**Web:** https://ammaconsulting.github.io/observatorio-aeropuertos-sur/
+**Web:** https://josehino.github.io/observatorio-aeropuertos-sur/
 
 ## Fuentes
 
